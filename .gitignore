@@ -1,0 +1,14 @@
+# PDFs are large binaries — store separately
+pdf_files/**/*.pdf
+
+# Generated output — reproducible from PDFs + pipeline
+output/
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
